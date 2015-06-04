@@ -11,7 +11,6 @@ You can download older **msrp4j** releases here:
   * [msrp4j-cli-1.0.18.tar.gz](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-cli-1.0.18.tar.gz)
   * [msrp4j-sources-1.0.18.zip](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-sources-1.0.18.zip)
   * [msrp4j-javadocs-1.0.18.zip](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-javadocs-1.0.18.zip)
-
   * [msrp4j-1.0.3.tar.gz](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-1.0.3.tar.gz)
   * [msrp4j-cli-1.0.3.tar.gz](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-cli-1.0.3.tar.gz)
   * [msrp4j-sources-1.0.3.zip](https://s3.amazonaws.com/archie-public/msrp4j/msrp4j-sources-1.0.3.zip)
